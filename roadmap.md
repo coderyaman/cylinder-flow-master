@@ -19,3 +19,7 @@
 - [ ] Üretim görmüş iptalin muhasebe geçişini canlı veride doğrula
 - [ ] İptal kaynaklı muhasebe paketlerinde ticari grup sayımını canlı veride doğrula
 - [ ] Ayrıntılı trend grafikleri ve dışa aktarma (ileriki aşama)
+
+## GitHub'a aktarım
+
+- [ ] Git senkronizasyonunu Project settings → Git ekranından başlat (kullanıcı eylemi gerekiyor; bağlantı kurulduktan sonra depo adı ve ilk gönderim doğrulanacak)
